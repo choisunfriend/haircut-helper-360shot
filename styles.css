@@ -975,8 +975,10 @@ body:not(.dev) #diagInfoBox,
 body:not(.dev) #devMini3D,
 body:not(.dev) #devMini3DOpen{display:none !important;}
 
-/* 조정 화면 위쪽 개발용 버튼 줄(마네킹 초기화·쪽집게·되돌리기·시술 스펙·원본 대조)과 3D 시술 스펙 버튼도 숨김 — ?dev 로 보기 */
-body:not(.dev) #screen-adjust .mode-bar,
+/* (2026-12-01) 360shot(판매자·미용실용)은 조정 화면 시술 도구를 씀 — 마네킹 초기화 · 빗질 · 빗어 넘기기(세기·되돌리기) · 쪽집게(되돌리기)는 보임
+   (haircut-helper Changeclothes 브랜치처럼). 개발용(원본 그대로 보기 · 옮기기 실험)과 시술 스펙 버튼만 숨김 — ?dev 로 보기 */
+body:not(.dev) #origAsIsBtn,
+body:not(.dev) #origExpBtn,
 body:not(.dev) #treatSpecBtn3D,
 body:not(.dev) #treatSpecBtnAdjust{display:none !important;}
 
