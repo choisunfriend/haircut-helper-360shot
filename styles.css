@@ -1005,3 +1005,15 @@ body:not(.dev) .bb-rack{top:14px;max-height:calc(100% - 110px);}
 
 /* (2026-12-01) 3D 카드가 여백(margin)만큼 오른쪽으로 넘치던 것 — index.html 이 width:100% 를 직접 넣어서 !important */
 #model3dViewport{width:auto !important;}
+
+/* (2026-12-01) 조정 화면 왼쪽 위 버튼 — 위 상태창(#adjustStyleTag)이 두 줄로 늘면 버튼과 겹치고,
+   빗질·넘기기를 한 줄에 나란히 두면 두상까지 덮었다 → 상태창은 최대 두 줄로 묶고,
+   버튼 묶음은 그 아래로 내려 전부 세로 한 줄로 정렬. */
+#screen-adjust #adjustStyleTag{right:10px;max-width:calc(100% - 20px);box-sizing:border-box;
+  white-space:normal;line-height:1.35;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;}
+#screen-adjust .mode-bar{top:62px;grid-template-columns:max-content;gap:5px;max-width:none;}
+#screen-adjust .mode-bar > *,
+#screen-adjust .mode-bar > #comb3dBtn,
+#screen-adjust .mode-bar > #comb3dSweepBtn,
+#screen-adjust .mode-bar > #comb3dSweepK,
+#screen-adjust .mode-bar > #comb3dUndoBtn{grid-column:1;}
