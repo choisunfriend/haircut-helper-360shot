@@ -1017,3 +1017,7 @@ body:not(.dev) .bb-rack{top:14px;max-height:calc(100% - 110px);}
 #screen-adjust .mode-bar > #comb3dSweepBtn,
 #screen-adjust .mode-bar > #comb3dSweepK,
 #screen-adjust .mode-bar > #comb3dUndoBtn{grid-column:1;}
+
+/* (2026-12-02) 전면·후면 카메라 전환 버튼 — 촬영 화면 오른쪽 위 */
+.cam-flip{position:absolute;top:10px;right:10px;z-index:5;background:rgba(27,24,22,0.72);border:1px solid var(--line);color:#F3E9DD;font-size:12px;padding:6px 11px;border-radius:14px;cursor:pointer;}
+.cam-flip:active{transform:scale(0.96);}
